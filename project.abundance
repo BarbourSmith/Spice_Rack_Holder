@@ -4525,7 +4525,7 @@
       "x": 0.5787,
       "y": 0.8385,
       "uniqueID": "id-6499",
-      "name": "New Molecule",
+      "name": "Set Up Cut",
       "ioValues": [
         {
           "name": "input",
@@ -4975,8 +4975,8 @@
         },
         {
           "atomType": "Rotate",
-          "x": 0.5298,
-          "y": 0.5949,
+          "x": 0.5496,
+          "y": 0.3371,
           "uniqueID": "id-6578",
           "ioValues": [
             {
@@ -5042,19 +5042,9 @@
           "ap2ID": "id-6514"
         },
         {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-6514",
-          "ap2ID": "id-6501"
-        },
-        {
           "ap2Name": "geometry",
           "ap1ID": "id-6514",
           "ap2ID": "id-6578"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-6514",
-          "ap2ID": "id-6584"
         },
         {
           "ap2Name": "geometry",
@@ -5062,9 +5052,19 @@
           "ap2ID": "id-6513"
         },
         {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-6578",
+          "ap2ID": "id-6501"
+        },
+        {
           "ap2Name": "Shape",
           "ap1ID": "id-6578",
           "ap2ID": "id-6503"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6578",
+          "ap2ID": "id-6584"
         }
       ],
       "fileTypeVersion": 1
