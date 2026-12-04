@@ -1016,6 +1016,10 @@
         {
           "name": "Shelf Pitch",
           "ioValue": 190
+        },
+        {
+          "name": "Wood Thickness",
+          "ioValue": 18
         }
       ],
       "topLevel": false,
@@ -1034,8 +1038,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0254,
+          "y": 0.1538,
           "uniqueID": "id-2261",
           "name": "Hole Spacing",
           "type": "number",
@@ -1043,8 +1047,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0254,
+          "y": 0.2462,
           "uniqueID": "id-2264",
           "name": "Hole Height",
           "type": "number",
@@ -1052,8 +1056,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.3,
+          "x": 0.0254,
+          "y": 0.3385,
           "uniqueID": "id-2267",
           "name": "Hole Height Offset",
           "type": "number",
@@ -1061,8 +1065,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.4,
+          "x": 0.0254,
+          "y": 0.4308,
           "uniqueID": "id-2270",
           "name": "Shelf Pitch",
           "type": "number",
@@ -1115,6 +1119,10 @@
             {
               "name": "Shelf Pitch",
               "ioValue": 190
+            },
+            {
+              "name": "Wood Thickness",
+              "ioValue": 18
             }
           ],
           "topLevel": false,
@@ -1133,8 +1141,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2549",
               "name": "Shelf Pitch",
               "type": "number",
@@ -1204,24 +1212,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0254,
+                  "y": 0.1538,
                   "uniqueID": "id-2564",
                   "name": "X_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0254,
+                  "y": 0.2462,
                   "uniqueID": "id-2565",
                   "name": "Y_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.3,
+                  "x": 0.0254,
+                  "y": 0.3385,
                   "uniqueID": "id-2566",
                   "name": "Radius",
                   "options": []
@@ -1362,6 +1370,15 @@
                 }
               ],
               "unionType": "Fusion"
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.2462,
+              "uniqueID": "id-6405",
+              "name": "Wood Thickness",
+              "type": "number",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -1419,6 +1436,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-2599",
               "ap2ID": "id-2547"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-6405",
+              "ap2ID": "id-2583"
             }
           ],
           "fileTypeVersion": 1
@@ -1433,6 +1455,10 @@
             {
               "name": "Shelf Pitch",
               "ioValue": 190
+            },
+            {
+              "name": "Wood Thickness",
+              "ioValue": 18
             }
           ],
           "topLevel": false,
@@ -1451,8 +1477,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2608",
               "name": "Shelf Pitch",
               "type": "number",
@@ -1554,8 +1580,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0254,
+                  "y": 0.1538,
                   "uniqueID": "id-2635",
                   "name": "Shelf Pitch",
                   "type": "number",
@@ -1634,8 +1660,7 @@
                     },
                     {
                       "name": "Radius",
-                      "ioValue": 20,
-                      "currentEquation": "20"
+                      "ioValue": 20
                     }
                   ],
                   "topLevel": false,
@@ -1654,24 +1679,24 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0,
-                      "y": 0.2,
+                      "x": 0.0254,
+                      "y": 0.1538,
                       "uniqueID": "id-2665",
                       "name": "X_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0,
-                      "y": 0.2,
+                      "x": 0.0254,
+                      "y": 0.2462,
                       "uniqueID": "id-2666",
                       "name": "Y_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0,
-                      "y": 0.3,
+                      "x": 0.0254,
+                      "y": 0.3385,
                       "uniqueID": "id-2667",
                       "name": "Radius",
                       "options": []
@@ -1846,8 +1871,7 @@
                     },
                     {
                       "name": "Radius",
-                      "ioValue": 20,
-                      "currentEquation": "20"
+                      "ioValue": 20
                     }
                   ],
                   "topLevel": false,
@@ -1866,24 +1890,24 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0,
-                      "y": 0.2,
+                      "x": 0.0254,
+                      "y": 0.1538,
                       "uniqueID": "id-4264",
                       "name": "X_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0,
-                      "y": 0.2,
+                      "x": 0.0254,
+                      "y": 0.2462,
                       "uniqueID": "id-4265",
                       "name": "Y_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0,
-                      "y": 0.3,
+                      "x": 0.0254,
+                      "y": 0.3385,
                       "uniqueID": "id-4266",
                       "name": "Radius",
                       "options": []
@@ -2102,7 +2126,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 30
+                  "ioValue": 100
                 }
               ]
             },
@@ -2166,24 +2190,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0254,
+                  "y": 0.1538,
                   "uniqueID": "id-4354",
                   "name": "X_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0254,
+                  "y": 0.2462,
                   "uniqueID": "id-4355",
                   "name": "Y_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.3,
+                  "x": 0.0254,
+                  "y": 0.3385,
                   "uniqueID": "id-4356",
                   "name": "Radius",
                   "options": []
@@ -2314,6 +2338,15 @@
                 }
               ],
               "unionType": "Fusion"
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.2462,
+              "uniqueID": "id-6408",
+              "name": "Wood Thickness",
+              "type": "number",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -2406,6 +2439,16 @@
               "ap2Name": "retain",
               "ap1ID": "id-4388",
               "ap2ID": "id-2736"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-6408",
+              "ap2ID": "id-2740"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-6408",
+              "ap2ID": "id-4373"
             }
           ],
           "fileTypeVersion": 1
@@ -2424,6 +2467,10 @@
             {
               "name": "Hole Height",
               "ioValue": -182.5
+            },
+            {
+              "name": "Wood Thickness",
+              "ioValue": 18
             }
           ],
           "topLevel": false,
@@ -2442,8 +2489,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2748",
               "name": "Hole Spacing",
               "type": "number",
@@ -2451,8 +2498,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2751",
               "name": "Hole Height",
               "type": "number",
@@ -2661,6 +2708,15 @@
               "interpreterVersion": 1,
               "code": "/**\n * 2D outline of a wall-hole tab, centered on the hole.\n * The tab reaches back into the side rail and has concave fillets\n * where it meets the rail edge, plus rounded outer corners.\n * railGap: distance from hole center to the rail's outer edge (mm)\n * flip: false = rail is toward -x (right tab), true = toward +x (left tab)\n */\nfunction run(\n  railGap: number = 18.75,\n  flip: boolean = false,\n  tabHeight: number = 30,\n  reach: number = 13,\n  filletRadius: number = 8,\n  cornerRadius: number = 5,\n): Assembly {\n  const s = flip ? -1 : 1;\n  const h = tabHeight / 2;\n  const xr = -railGap; // rail edge\n  const xi = xr - 5; // overlap into the rail so the fusion is solid\n  const yb = h + filletRadius + 2; // room along the rail for the fillet\n  const outline = replicad\n    .draw([s * xi, -yb])\n    .lineTo([s * xr, -yb])\n    .lineTo([s * xr, -h])\n    .customCorner(filletRadius)\n    .lineTo([s * reach, -h])\n    .customCorner(cornerRadius)\n    .lineTo([s * reach, h])\n    .customCorner(cornerRadius)\n    .lineTo([s * xr, h])\n    .customCorner(filletRadius)\n    .lineTo([s * xr, yb])\n    .lineTo([s * xi, yb])\n    .close();\n  return new Assembly({ geometry: outline });\n}\n",
               "compiledCode": "\"use strict\";\n/**\n * 2D outline of a wall-hole tab, centered on the hole.\n * The tab reaches back into the side rail and has concave fillets\n * where it meets the rail edge, plus rounded outer corners.\n * railGap: distance from hole center to the rail's outer edge (mm)\n * flip: false = rail is toward -x (right tab), true = toward +x (left tab)\n */\nfunction run(railGap = 18.75, flip = false, tabHeight = 30, reach = 13, filletRadius = 8, cornerRadius = 5) {\n    const s = flip ? -1 : 1;\n    const h = tabHeight / 2;\n    const xr = -railGap; // rail edge\n    const xi = xr - 5; // overlap into the rail so the fusion is solid\n    const yb = h + filletRadius + 2; // room along the rail for the fillet\n    const outline = replicad\n        .draw([s * xi, -yb])\n        .lineTo([s * xr, -yb])\n        .lineTo([s * xr, -h])\n        .customCorner(filletRadius)\n        .lineTo([s * reach, -h])\n        .customCorner(cornerRadius)\n        .lineTo([s * reach, h])\n        .customCorner(cornerRadius)\n        .lineTo([s * xr, h])\n        .customCorner(filletRadius)\n        .lineTo([s * xr, yb])\n        .lineTo([s * xi, yb])\n        .close();\n    return new Assembly({ geometry: outline });\n}\n"
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.3385,
+              "uniqueID": "id-6411",
+              "name": "Wood Thickness",
+              "type": "number",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -2743,6 +2799,16 @@
               "ap2Name": "geometry",
               "ap1ID": "id-5718",
               "ap2ID": "id-4313"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-6411",
+              "ap2ID": "id-2959"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-6411",
+              "ap2ID": "id-4313"
             }
           ],
           "fileTypeVersion": 1
@@ -2765,6 +2831,10 @@
             {
               "name": "Hole Height Offset",
               "ioValue": 0
+            },
+            {
+              "name": "Wood Thickness",
+              "ioValue": 18
             }
           ],
           "topLevel": false,
@@ -2783,8 +2853,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2978",
               "name": "Hole Spacing",
               "type": "number",
@@ -2792,8 +2862,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2981",
               "name": "Hole Height",
               "type": "number",
@@ -2801,8 +2871,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.3,
+              "x": 0.0254,
+              "y": 0.3385,
               "uniqueID": "id-2984",
               "name": "Hole Height Offset",
               "type": "number",
@@ -3037,6 +3107,15 @@
               "interpreterVersion": 1,
               "code": "/**\n * 2D outline of a wall-hole tab, centered on the hole.\n * The tab reaches back into the side rail and has concave fillets\n * where it meets the rail edge, plus rounded outer corners.\n * railGap: distance from hole center to the rail's outer edge (mm)\n * flip: false = rail is toward -x (right tab), true = toward +x (left tab)\n */\nfunction run(\n  railGap: number = 18.75,\n  flip: boolean = false,\n  tabHeight: number = 30,\n  reach: number = 13,\n  filletRadius: number = 8,\n  cornerRadius: number = 5,\n): Assembly {\n  const s = flip ? -1 : 1;\n  const h = tabHeight / 2;\n  const xr = -railGap; // rail edge\n  const xi = xr - 5; // overlap into the rail so the fusion is solid\n  const yb = h + filletRadius + 2; // room along the rail for the fillet\n  const outline = replicad\n    .draw([s * xi, -yb])\n    .lineTo([s * xr, -yb])\n    .lineTo([s * xr, -h])\n    .customCorner(filletRadius)\n    .lineTo([s * reach, -h])\n    .customCorner(cornerRadius)\n    .lineTo([s * reach, h])\n    .customCorner(cornerRadius)\n    .lineTo([s * xr, h])\n    .customCorner(filletRadius)\n    .lineTo([s * xr, yb])\n    .lineTo([s * xi, yb])\n    .close();\n  return new Assembly({ geometry: outline });\n}\n",
               "compiledCode": "\"use strict\";\n/**\n * 2D outline of a wall-hole tab, centered on the hole.\n * The tab reaches back into the side rail and has concave fillets\n * where it meets the rail edge, plus rounded outer corners.\n * railGap: distance from hole center to the rail's outer edge (mm)\n * flip: false = rail is toward -x (right tab), true = toward +x (left tab)\n */\nfunction run(railGap = 18.75, flip = false, tabHeight = 30, reach = 13, filletRadius = 8, cornerRadius = 5) {\n    const s = flip ? -1 : 1;\n    const h = tabHeight / 2;\n    const xr = -railGap; // rail edge\n    const xi = xr - 5; // overlap into the rail so the fusion is solid\n    const yb = h + filletRadius + 2; // room along the rail for the fillet\n    const outline = replicad\n        .draw([s * xi, -yb])\n        .lineTo([s * xr, -yb])\n        .lineTo([s * xr, -h])\n        .customCorner(filletRadius)\n        .lineTo([s * reach, -h])\n        .customCorner(cornerRadius)\n        .lineTo([s * reach, h])\n        .customCorner(cornerRadius)\n        .lineTo([s * xr, h])\n        .customCorner(filletRadius)\n        .lineTo([s * xr, yb])\n        .lineTo([s * xi, yb])\n        .close();\n    return new Assembly({ geometry: outline });\n}\n"
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.4308,
+              "uniqueID": "id-6414",
+              "name": "Wood Thickness",
+              "type": "number",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -3139,6 +3218,16 @@
               "ap2Name": "geometry",
               "ap1ID": "id-5733",
               "ap2ID": "id-4348"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-6414",
+              "ap2ID": "id-3202"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-6414",
+              "ap2ID": "id-4348"
             }
           ],
           "fileTypeVersion": 1
@@ -3179,8 +3268,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-3223",
               "name": "Hole Spacing",
               "type": "number",
@@ -3188,8 +3277,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-3226",
               "name": "Hole Height",
               "type": "number",
@@ -3197,8 +3286,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.3,
+              "x": 0.0254,
+              "y": 0.3385,
               "uniqueID": "id-3229",
               "name": "Hole Height Offset",
               "type": "number",
@@ -3274,7 +3363,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 30
+                  "ioValue": 100
                 }
               ]
             },
@@ -3446,8 +3535,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-3276",
               "name": "Shelf Pitch",
               "type": "number",
@@ -3584,7 +3673,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 30
+                  "ioValue": 100
                 }
               ]
             },
@@ -3923,8 +4012,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-3368",
               "name": "shape",
               "type": "edgeselect",
@@ -3933,8 +4022,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-3369",
               "name": "radius",
               "options": []
@@ -3966,6 +4055,15 @@
           "unitsKey": "Unitless",
           "fileTypeVersion": 1,
           "lastReloadedFromGithubAt": 1791665739383
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.5231,
+          "uniqueID": "id-6402",
+          "name": "Wood Thickness",
+          "type": "number",
+          "options": []
         }
       ],
       "allConnectors": [
@@ -4083,6 +4181,26 @@
           "ap2Name": "geometry",
           "ap1ID": "id-3370",
           "ap2ID": "id-2303"
+        },
+        {
+          "ap2Name": "Wood Thickness",
+          "ap1ID": "id-6402",
+          "ap2ID": "id-2545"
+        },
+        {
+          "ap2Name": "Wood Thickness",
+          "ap1ID": "id-6402",
+          "ap2ID": "id-2604"
+        },
+        {
+          "ap2Name": "Wood Thickness",
+          "ap1ID": "id-6402",
+          "ap2ID": "id-2744"
+        },
+        {
+          "ap2Name": "Wood Thickness",
+          "ap1ID": "id-6402",
+          "ap2ID": "id-2974"
         }
       ],
       "fileTypeVersion": 1
@@ -4113,8 +4231,8 @@
     },
     {
       "atomType": "Constant",
-      "x": 0.2,
-      "y": 0.8,
+      "x": 0.293,
+      "y": 0.1813,
       "uniqueID": "id-2318",
       "name": "Shelf Pitch",
       "value": 190
@@ -4330,10 +4448,15 @@
           "currentEquation": "#3F3CDD"
         },
         {
-          "name": "fontSize",
-          "ioValue": 40
+          "name": "offset",
+          "ioValue": 0
         }
-      ]
+      ],
+      "anchorModes": {
+        "start": "point",
+        "end": "point"
+      },
+      "textMode": "custom"
     },
     {
       "atomType": "Label",
@@ -4372,10 +4495,255 @@
           "currentEquation": "#3F3CDD"
         },
         {
-          "name": "fontSize",
-          "ioValue": 34
+          "name": "offset",
+          "ioValue": 0
         }
-      ]
+      ],
+      "anchorModes": {
+        "start": "point",
+        "end": "point"
+      },
+      "textMode": "custom"
+    },
+    {
+      "atomType": "Constant",
+      "x": 0.0476,
+      "y": 0.8584,
+      "uniqueID": "id-6400",
+      "name": "Wood Thickness",
+      "value": 18
+    },
+    {
+      "atomType": "GitHubMolecule",
+      "x": 0.5708,
+      "y": 0.83,
+      "uniqueID": "id-6431",
+      "name": "Label_Bounding_Box",
+      "ioValues": [
+        {
+          "name": "Shape",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Font_Size",
+          "ioValue": 34
+        },
+        {
+          "name": "Decimals",
+          "ioValue": 1
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-6422",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Code",
+          "x": 0.4583,
+          "y": 0.337,
+          "uniqueID": "id-6423",
+          "ioValues": [
+            {
+              "name": "input",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "labelColor",
+              "ioValue": "#3A2F28",
+              "currentEquation": "#3A2F28"
+            },
+            {
+              "name": "fontSize",
+              "ioValue": 34
+            },
+            {
+              "name": "decimals",
+              "ioValue": 1
+            }
+          ],
+          "interpreterVersion": 1,
+          "code": "type Vec3 = [number, number, number];\n\ntype LabelPayload = {\n  type: \"Label\";\n  fontSize: number;\n  line: {\n    start: Vec3;\n    end: Vec3;\n    color: string;\n    linewidth: number;\n  };\n  endSegments: {\n    start: { p1: Vec3; p2: Vec3 };\n    end: { p1: Vec3; p2: Vec3 };\n    color: string;\n    linewidth: number;\n  };\n  text: {\n    value: string;\n    color: string;\n    position: Vec3;\n    scale: Vec3;\n    font: string;\n    linewidth: number;\n  };\n  movement: { x: number; y: number; z: number };\n  rotation: { x: number; y: number; z: number };\n};\n\nfunction run(\n  input: Assembly,\n  labelColor: string = \"#2C241F\",\n  fontSize: number = 1,\n  decimals: number = 2\n) {\n  if (!input) {\n    throw new Error(\"Connect a geometry Assembly to the input.\");\n  }\n\n  const leaves = collectLeaves(input);\n  if (leaves.length === 0) {\n    throw new Error(\"Input assembly has no leaf geometry.\");\n  }\n\n  let minX = Number.POSITIVE_INFINITY;\n  let minY = Number.POSITIVE_INFINITY;\n  let minZ = Number.POSITIVE_INFINITY;\n  let maxX = Number.NEGATIVE_INFINITY;\n  let maxY = Number.NEGATIVE_INFINITY;\n  let maxZ = Number.NEGATIVE_INFINITY;\n\n  let all2D = true;\n  let foundBounds = false;\n\n  for (const leaf of leaves) {\n    const geom: any = (leaf as any).geometry;\n    const bbox = geom && geom.boundingBox;\n    const bounds = bbox && bbox.bounds;\n\n    if (!bounds || !Array.isArray(bounds) || bounds.length < 2) {\n      continue;\n    }\n\n    const b0: any[] = bounds[0];\n    const b1: any[] = bounds[1];\n    if (!Array.isArray(b0) || !Array.isArray(b1) || b0.length < 2 || b1.length < 2) {\n      continue;\n    }\n\n    const lx = Number(b0[0]);\n    const ly = Number(b0[1]);\n    const lz = Number(b0.length > 2 ? b0[2] : 0);\n\n    const ux = Number(b1[0]);\n    const uy = Number(b1[1]);\n    const uz = Number(b1.length > 2 ? b1[2] : 0);\n\n    minX = Math.min(minX, lx);\n    minY = Math.min(minY, ly);\n    minZ = Math.min(minZ, lz);\n\n    maxX = Math.max(maxX, ux);\n    maxY = Math.max(maxY, uy);\n    maxZ = Math.max(maxZ, uz);\n\n    const leafIs2D =\n      typeof (leaf as any).is2D === \"function\" ? (leaf as any).is2D() : b0.length < 3;\n    if (!leafIs2D) all2D = false;\n\n    foundBounds = true;\n  }\n\n  if (!foundBounds) {\n    throw new Error(\"Could not read bounding boxes from the input geometry.\");\n  }\n\n  const dx = Math.max(0, maxX - minX);\n  const dy = Math.max(0, maxY - minY);\n  const dz = Math.max(0, maxZ - minZ);\n\n  const span = Math.max(dx, dy, dz, 1e-6);\n  const margin = span * 0.08;\n\n  // Uniform text scale for all axis labels so font appears consistent.\n  const textScaleX = span * 0.12 * fontSize;\n  const textScaleY = span * 0.06 * fontSize;\n\n  const labels: LabelPayload[] = [];\n\n  // X dimension (offset below)\n  labels.push(\n    makeLabel(\n      \"X: \" + fmt(dx, decimals),\n      [minX, minY - margin, minZ],\n      [maxX, minY - margin, minZ],\n      labelColor,\n      fontSize,\n      textScaleX,\n      textScaleY\n    )\n  );\n\n  // Y dimension (offset left)\n  labels.push(\n    makeLabel(\n      \"Y: \" + fmt(dy, decimals),\n      [minX - margin, minY, minZ],\n      [minX - margin, maxY, minZ],\n      labelColor,\n      fontSize,\n      textScaleX,\n      textScaleY\n    )\n  );\n\n  // Z dimension only for non-2D input\n  if (!all2D) {\n    labels.push(\n      makeLabel(\n        \"Z: \" + fmt(dz, decimals),\n        [maxX + margin, maxY + margin, minZ],\n        [maxX + margin, maxY + margin, maxZ],\n        labelColor,\n        fontSize,\n        textScaleX,\n        textScaleY\n      )\n    );\n  }\n\n  // Preserve source geometry and metadata, then append generated labels.\n  const out: any = new Assembly(input as any);\n  const prev = Array.isArray(out.nonReplicadSerialized)\n    ? out.nonReplicadSerialized\n    : out.nonReplicadSerialized\n      ? [out.nonReplicadSerialized]\n      : [];\n  out.nonReplicadSerialized = prev.concat(labels);\n\n  return out;\n}\n\nfunction collectLeaves(node: Assembly): Assembly[] {\n  if ((node as any).isLeaf && (node as any).isLeaf()) {\n    return [node];\n  }\n  const children: any[] = Array.isArray((node as any).geometry)\n    ? ((node as any).geometry as any[])\n    : [];\n  const out: Assembly[] = [];\n  for (const child of children) {\n    out.push(...collectLeaves(child as Assembly));\n  }\n  return out;\n}\n\nfunction fmt(v: number, decimals: number): string {\n  const d = Math.max(0, Math.min(6, Math.floor(decimals)));\n  const p = Math.pow(10, d);\n  const rounded = Math.round(v * p) / p;\n  return String(rounded);\n}\n\nfunction makeLabel(\n  text: string,\n  start: Vec3,\n  end: Vec3,\n  color: string,\n  fontSize: number,\n  textScaleX: number,\n  textScaleY: number\n): LabelPayload {\n  const lineDir = normalize(sub(end, start));\n\n  const ref: Vec3 = Math.abs(lineDir[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];\n  const segDir = normalize(cross(lineDir, ref));\n\n  let perp: Vec3 = normalize([-lineDir[1], lineDir[0], 0]);\n  if (length(perp) < 1e-9) perp = [0, 1, 0];\n\n  const lineLength = Math.max(length(sub(end, start)), 1e-6);\n  const endSegmentLength = Math.max(lineLength * 0.05, lineLength * 0.02);\n\n  const startP1 = sub(start, mul(segDir, endSegmentLength / 2));\n  const startP2 = add(start, mul(segDir, endSegmentLength / 2));\n  const endP1 = sub(end, mul(segDir, endSegmentLength / 2));\n  const endP2 = add(end, mul(segDir, endSegmentLength / 2));\n\n  const mid = mul(add(start, end), 0.5);\n  const offset = mul(perp, 2.5);\n  const textPos = add(mid, offset);\n\n  return {\n    type: \"Label\",\n    fontSize,\n    line: {\n      start,\n      end,\n      color,\n      linewidth: 5\n    },\n    endSegments: {\n      start: { p1: startP1, p2: startP2 },\n      end: { p1: endP1, p2: endP2 },\n      color,\n      linewidth: 5\n    },\n    text: {\n      value: text,\n      color,\n      position: textPos,\n      scale: [textScaleX, textScaleY, 1],\n      font: \"Bold \" + String(fontSize) + \"px Arial\",\n      linewidth: fontSize * 0.4\n    },\n    movement: { x: 0, y: 0, z: 0 },\n    rotation: { x: 0, y: 0, z: 0 }\n  };\n}\n\nfunction add(a: Vec3, b: Vec3): Vec3 {\n  return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\n}\nfunction sub(a: Vec3, b: Vec3): Vec3 {\n  return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\n}\nfunction mul(a: Vec3, s: number): Vec3 {\n  return [a[0] * s, a[1] * s, a[2] * s];\n}\nfunction cross(a: Vec3, b: Vec3): Vec3 {\n  return [\n    a[1] * b[2] - a[2] * b[1],\n    a[2] * b[0] - a[0] * b[2],\n    a[0] * b[1] - a[1] * b[0]\n  ];\n}\nfunction length(a: Vec3): number {\n  return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2]);\n}\nfunction normalize(a: Vec3): Vec3 {\n  const len = length(a);\n  if (len < 1e-12) return [0, 0, 0];\n  return [a[0] / len, a[1] / len, a[2] / len];\n}",
+          "compiledCode": "\"use strict\";\nfunction run(input, labelColor = \"#2C241F\", fontSize = 1, decimals = 2) {\n    if (!input) {\n        throw new Error(\"Connect a geometry Assembly to the input.\");\n    }\n    const leaves = collectLeaves(input);\n    if (leaves.length === 0) {\n        throw new Error(\"Input assembly has no leaf geometry.\");\n    }\n    let minX = Number.POSITIVE_INFINITY;\n    let minY = Number.POSITIVE_INFINITY;\n    let minZ = Number.POSITIVE_INFINITY;\n    let maxX = Number.NEGATIVE_INFINITY;\n    let maxY = Number.NEGATIVE_INFINITY;\n    let maxZ = Number.NEGATIVE_INFINITY;\n    let all2D = true;\n    let foundBounds = false;\n    for (const leaf of leaves) {\n        const geom = leaf.geometry;\n        const bbox = geom && geom.boundingBox;\n        const bounds = bbox && bbox.bounds;\n        if (!bounds || !Array.isArray(bounds) || bounds.length < 2) {\n            continue;\n        }\n        const b0 = bounds[0];\n        const b1 = bounds[1];\n        if (!Array.isArray(b0) || !Array.isArray(b1) || b0.length < 2 || b1.length < 2) {\n            continue;\n        }\n        const lx = Number(b0[0]);\n        const ly = Number(b0[1]);\n        const lz = Number(b0.length > 2 ? b0[2] : 0);\n        const ux = Number(b1[0]);\n        const uy = Number(b1[1]);\n        const uz = Number(b1.length > 2 ? b1[2] : 0);\n        minX = Math.min(minX, lx);\n        minY = Math.min(minY, ly);\n        minZ = Math.min(minZ, lz);\n        maxX = Math.max(maxX, ux);\n        maxY = Math.max(maxY, uy);\n        maxZ = Math.max(maxZ, uz);\n        const leafIs2D = typeof leaf.is2D === \"function\" ? leaf.is2D() : b0.length < 3;\n        if (!leafIs2D)\n            all2D = false;\n        foundBounds = true;\n    }\n    if (!foundBounds) {\n        throw new Error(\"Could not read bounding boxes from the input geometry.\");\n    }\n    const dx = Math.max(0, maxX - minX);\n    const dy = Math.max(0, maxY - minY);\n    const dz = Math.max(0, maxZ - minZ);\n    const span = Math.max(dx, dy, dz, 1e-6);\n    const margin = span * 0.08;\n    // Uniform text scale for all axis labels so font appears consistent.\n    const textScaleX = span * 0.12 * fontSize;\n    const textScaleY = span * 0.06 * fontSize;\n    const labels = [];\n    // X dimension (offset below)\n    labels.push(makeLabel(\"X: \" + fmt(dx, decimals), [minX, minY - margin, minZ], [maxX, minY - margin, minZ], labelColor, fontSize, textScaleX, textScaleY));\n    // Y dimension (offset left)\n    labels.push(makeLabel(\"Y: \" + fmt(dy, decimals), [minX - margin, minY, minZ], [minX - margin, maxY, minZ], labelColor, fontSize, textScaleX, textScaleY));\n    // Z dimension only for non-2D input\n    if (!all2D) {\n        labels.push(makeLabel(\"Z: \" + fmt(dz, decimals), [maxX + margin, maxY + margin, minZ], [maxX + margin, maxY + margin, maxZ], labelColor, fontSize, textScaleX, textScaleY));\n    }\n    // Preserve source geometry and metadata, then append generated labels.\n    const out = new Assembly(input);\n    const prev = Array.isArray(out.nonReplicadSerialized)\n        ? out.nonReplicadSerialized\n        : out.nonReplicadSerialized\n            ? [out.nonReplicadSerialized]\n            : [];\n    out.nonReplicadSerialized = prev.concat(labels);\n    return out;\n}\nfunction collectLeaves(node) {\n    if (node.isLeaf && node.isLeaf()) {\n        return [node];\n    }\n    const children = Array.isArray(node.geometry)\n        ? node.geometry\n        : [];\n    const out = [];\n    for (const child of children) {\n        out.push(...collectLeaves(child));\n    }\n    return out;\n}\nfunction fmt(v, decimals) {\n    const d = Math.max(0, Math.min(6, Math.floor(decimals)));\n    const p = Math.pow(10, d);\n    const rounded = Math.round(v * p) / p;\n    return String(rounded);\n}\nfunction makeLabel(text, start, end, color, fontSize, textScaleX, textScaleY) {\n    const lineDir = normalize(sub(end, start));\n    const ref = Math.abs(lineDir[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];\n    const segDir = normalize(cross(lineDir, ref));\n    let perp = normalize([-lineDir[1], lineDir[0], 0]);\n    if (length(perp) < 1e-9)\n        perp = [0, 1, 0];\n    const lineLength = Math.max(length(sub(end, start)), 1e-6);\n    const endSegmentLength = Math.max(lineLength * 0.05, lineLength * 0.02);\n    const startP1 = sub(start, mul(segDir, endSegmentLength / 2));\n    const startP2 = add(start, mul(segDir, endSegmentLength / 2));\n    const endP1 = sub(end, mul(segDir, endSegmentLength / 2));\n    const endP2 = add(end, mul(segDir, endSegmentLength / 2));\n    const mid = mul(add(start, end), 0.5);\n    const offset = mul(perp, 2.5);\n    const textPos = add(mid, offset);\n    return {\n        type: \"Label\",\n        fontSize,\n        line: {\n            start,\n            end,\n            color,\n            linewidth: 5\n        },\n        endSegments: {\n            start: { p1: startP1, p2: startP2 },\n            end: { p1: endP1, p2: endP2 },\n            color,\n            linewidth: 5\n        },\n        text: {\n            value: text,\n            color,\n            position: textPos,\n            scale: [textScaleX, textScaleY, 1],\n            font: \"Bold \" + String(fontSize) + \"px Arial\",\n            linewidth: fontSize * 0.4\n        },\n        movement: { x: 0, y: 0, z: 0 },\n        rotation: { x: 0, y: 0, z: 0 }\n    };\n}\nfunction add(a, b) {\n    return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\n}\nfunction sub(a, b) {\n    return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\n}\nfunction mul(a, s) {\n    return [a[0] * s, a[1] * s, a[2] * s];\n}\nfunction cross(a, b) {\n    return [\n        a[1] * b[2] - a[2] * b[1],\n        a[2] * b[0] - a[0] * b[2],\n        a[0] * b[1] - a[1] * b[0]\n    ];\n}\nfunction length(a) {\n    return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2]);\n}\nfunction normalize(a) {\n    const len = length(a);\n    if (len < 1e-12)\n        return [0, 0, 0];\n    return [a[0] / len, a[1] / len, a[2] / len];\n}\n"
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.1422,
+          "y": 0.8524,
+          "uniqueID": "id-6424",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.2804,
+          "y": 0.844,
+          "uniqueID": "id-6425",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 50
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.3697,
+          "y": 0.7131,
+          "uniqueID": "id-6426",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.5761,
+          "y": 0.6992,
+          "uniqueID": "id-6427",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 10
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 30
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.1538,
+          "uniqueID": "id-6428",
+          "name": "Shape",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.2462,
+          "uniqueID": "id-6429",
+          "name": "Font_Size",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.3385,
+          "uniqueID": "id-6430",
+          "name": "Decimals",
+          "options": []
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-6423",
+          "ap2ID": "id-6422"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6424",
+          "ap2ID": "id-6425"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6425",
+          "ap2ID": "id-6426"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6426",
+          "ap2ID": "id-6427"
+        },
+        {
+          "ap2Name": "input",
+          "ap1ID": "id-6428",
+          "ap2ID": "id-6423"
+        },
+        {
+          "ap2Name": "fontSize",
+          "ap1ID": "id-6429",
+          "ap2ID": "id-6423"
+        },
+        {
+          "ap2Name": "decimals",
+          "ap1ID": "id-6430",
+          "ap2ID": "id-6423"
+        }
+      ],
+      "parentRepo": {
+        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.abundance?sanitize=true",
+        "dateCreated": "2026-07-15T16:37:50Z",
+        "dateModified": "2026-07-15T17:13:03Z",
+        "description": "Adds labels to show an input geometrie's bounding Box",
+        "forks": 0,
+        "githubMoleculesUsed": [],
+        "html_url": "https://github.com/BarbourSmith/Label_Bounding_Box",
+        "lastFoundGit": "2026-12-04T18:23:39.021Z",
+        "likes": 0,
+        "owner": "BarbourSmith",
+        "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.png?sanitize=true",
+        "privateRepo": false,
+        "pullRequests": [],
+        "ranking": 3,
+        "readme": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/README.md?sanitize=true",
+        "searchField": "label_bounding_box barboursmith adds labels to show an input geometrie's bounding box ",
+        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.svg?sanitize=true",
+        "topMoleculeID": "",
+        "topics": [],
+        "userRanking": 0,
+        "userSetAsThumbnail": false,
+        "yyyy": 2026,
+        "repoName": "Label_Bounding_Box",
+        "isLocal": false
+      },
+      "unitsKey": "Unitless",
+      "fileTypeVersion": 1,
+      "scaleToProjectUnits": true,
+      "lastReloadedFromGithubAt": 1796424263860
     }
   ],
   "allConnectors": [
@@ -4403,6 +4771,11 @@
       "ap2Name": "Shape2",
       "ap1ID": "id-2257",
       "ap2ID": "id-2335"
+    },
+    {
+      "ap2Name": "Shape",
+      "ap1ID": "id-2257",
+      "ap2ID": "id-6431"
     },
     {
       "ap2Name": "Hole Spacing",
@@ -4488,6 +4861,11 @@
       "ap2Name": "geometry",
       "ap1ID": "id-5069",
       "ap2ID": "id-5077"
+    },
+    {
+      "ap2Name": "Wood Thickness",
+      "ap1ID": "id-6400",
+      "ap2ID": "id-2257"
     }
   ],
   "unitsKey": "MM",
