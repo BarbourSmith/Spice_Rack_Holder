@@ -7,8 +7,7 @@
   "ioValues": [
     {
       "name": "Wood_Thickness",
-      "ioValue": 5,
-      "currentEquation": "5"
+      "ioValue": 5
     }
   ],
   "topLevel": true,
@@ -1045,8 +1044,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0214,
+          "y": 0.1297,
           "uniqueID": "id-2261",
           "name": "Hole Spacing",
           "type": "number",
@@ -1054,8 +1053,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0214,
+          "y": 0.2075,
           "uniqueID": "id-2264",
           "name": "Hole Height",
           "type": "number",
@@ -1063,8 +1062,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.3385,
+          "x": 0.0214,
+          "y": 0.2853,
           "uniqueID": "id-2267",
           "name": "Hole Height Offset",
           "type": "number",
@@ -1072,8 +1071,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.4308,
+          "x": 0.0214,
+          "y": 0.3632,
           "uniqueID": "id-2270",
           "name": "Shelf Pitch",
           "type": "number",
@@ -1148,8 +1147,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-2549",
               "name": "Shelf Pitch",
               "type": "number",
@@ -1219,24 +1218,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0214,
+                  "y": 0.1297,
                   "uniqueID": "id-2564",
                   "name": "X_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.2462,
+                  "x": 0.0214,
+                  "y": 0.2075,
                   "uniqueID": "id-2565",
                   "name": "Y_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.3385,
+                  "x": 0.0214,
+                  "y": 0.2853,
                   "uniqueID": "id-2566",
                   "name": "Radius",
                   "options": []
@@ -1293,9 +1292,9 @@
                 "privateRepo": false,
                 "dateModified": "2026-06-24T22:04:58Z"
               },
+              "lastReloadedFromGithubAt": 1791665471672,
               "unitsKey": "Unitless",
-              "fileTypeVersion": 1,
-              "lastReloadedFromGithubAt": 1791665471672
+              "fileTypeVersion": 1
             },
             {
               "atomType": "Extrude",
@@ -1380,8 +1379,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0214,
+              "y": 0.2075,
               "uniqueID": "id-6405",
               "name": "Wood Thickness",
               "type": "number",
@@ -1484,8 +1483,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-2608",
               "name": "Shelf Pitch",
               "type": "number",
@@ -1587,8 +1586,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0214,
+                  "y": 0.1297,
                   "uniqueID": "id-2635",
                   "name": "Shelf Pitch",
                   "type": "number",
@@ -1686,24 +1685,24 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0254,
-                      "y": 0.1538,
+                      "x": 0.0214,
+                      "y": 0.1297,
                       "uniqueID": "id-2665",
                       "name": "X_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0254,
-                      "y": 0.2462,
+                      "x": 0.0214,
+                      "y": 0.2075,
                       "uniqueID": "id-2666",
                       "name": "Y_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0254,
-                      "y": 0.3385,
+                      "x": 0.0214,
+                      "y": 0.2853,
                       "uniqueID": "id-2667",
                       "name": "Radius",
                       "options": []
@@ -1760,9 +1759,9 @@
                     "privateRepo": false,
                     "dateModified": "2026-06-24T22:04:58Z"
                   },
+                  "lastReloadedFromGithubAt": 1791665568033,
                   "unitsKey": "Unitless",
-                  "fileTypeVersion": 1,
-                  "lastReloadedFromGithubAt": 1791665568033
+                  "fileTypeVersion": 1
                 },
                 {
                   "atomType": "Move",
@@ -1897,24 +1896,24 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0254,
-                      "y": 0.1538,
+                      "x": 0.0214,
+                      "y": 0.1297,
                       "uniqueID": "id-4264",
                       "name": "X_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0254,
-                      "y": 0.2462,
+                      "x": 0.0214,
+                      "y": 0.2075,
                       "uniqueID": "id-4265",
                       "name": "Y_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0254,
-                      "y": 0.3385,
+                      "x": 0.0214,
+                      "y": 0.2853,
                       "uniqueID": "id-4266",
                       "name": "Radius",
                       "options": []
@@ -1971,9 +1970,9 @@
                     "privateRepo": false,
                     "dateModified": "2026-06-24T22:04:58Z"
                   },
+                  "lastReloadedFromGithubAt": 1791666790741,
                   "unitsKey": "Unitless",
-                  "fileTypeVersion": 1,
-                  "lastReloadedFromGithubAt": 1791666790741
+                  "fileTypeVersion": 1
                 },
                 {
                   "atomType": "Move",
@@ -2197,24 +2196,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0214,
+                  "y": 0.1297,
                   "uniqueID": "id-4354",
                   "name": "X_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.2462,
+                  "x": 0.0214,
+                  "y": 0.2075,
                   "uniqueID": "id-4355",
                   "name": "Y_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.3385,
+                  "x": 0.0214,
+                  "y": 0.2853,
                   "uniqueID": "id-4356",
                   "name": "Radius",
                   "options": []
@@ -2271,9 +2270,9 @@
                 "privateRepo": false,
                 "dateModified": "2026-06-24T22:04:58Z"
               },
+              "lastReloadedFromGithubAt": 1791667713992,
               "unitsKey": "Unitless",
-              "fileTypeVersion": 1,
-              "lastReloadedFromGithubAt": 1791667713992
+              "fileTypeVersion": 1
             },
             {
               "atomType": "Extrude",
@@ -2348,8 +2347,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0214,
+              "y": 0.2075,
               "uniqueID": "id-6408",
               "name": "Wood Thickness",
               "type": "number",
@@ -2496,8 +2495,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-2748",
               "name": "Hole Spacing",
               "type": "number",
@@ -2505,8 +2504,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0214,
+              "y": 0.2075,
               "uniqueID": "id-2751",
               "name": "Hole Height",
               "type": "number",
@@ -2718,8 +2717,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0214,
+              "y": 0.2853,
               "uniqueID": "id-6411",
               "name": "Wood Thickness",
               "type": "number",
@@ -2860,8 +2859,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-2978",
               "name": "Hole Spacing",
               "type": "number",
@@ -2869,8 +2868,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0214,
+              "y": 0.2075,
               "uniqueID": "id-2981",
               "name": "Hole Height",
               "type": "number",
@@ -2878,8 +2877,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0214,
+              "y": 0.2853,
               "uniqueID": "id-2984",
               "name": "Hole Height Offset",
               "type": "number",
@@ -3117,8 +3116,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.4308,
+              "x": 0.0214,
+              "y": 0.3632,
               "uniqueID": "id-6414",
               "name": "Wood Thickness",
               "type": "number",
@@ -3275,8 +3274,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-3223",
               "name": "Hole Spacing",
               "type": "number",
@@ -3284,8 +3283,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0214,
+              "y": 0.2075,
               "uniqueID": "id-3226",
               "name": "Hole Height",
               "type": "number",
@@ -3293,8 +3292,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0214,
+              "y": 0.2853,
               "uniqueID": "id-3229",
               "name": "Hole Height Offset",
               "type": "number",
@@ -3542,8 +3541,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-3276",
               "name": "Shelf Pitch",
               "type": "number",
@@ -4019,8 +4018,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-3368",
               "name": "shape",
               "type": "edgeselect",
@@ -4029,8 +4028,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0214,
+              "y": 0.2075,
               "uniqueID": "id-3369",
               "name": "radius",
               "options": []
@@ -4059,14 +4058,14 @@
             "privateRepo": false,
             "dateModified": "2026-07-21T21:34:22Z"
           },
+          "lastReloadedFromGithubAt": 1791665739383,
           "unitsKey": "Unitless",
-          "fileTypeVersion": 1,
-          "lastReloadedFromGithubAt": 1791665739383
+          "fileTypeVersion": 1
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.5231,
+          "x": 0.0214,
+          "y": 0.441,
           "uniqueID": "id-6402",
           "name": "Wood Thickness",
           "type": "number",
@@ -4514,8 +4513,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0254,
-      "y": 0.8612,
+      "x": 0.0214,
+      "y": 0.1297,
       "uniqueID": "id-6462",
       "name": "Wood_Thickness",
       "options": []
@@ -4686,8 +4685,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-6510",
               "name": "Shape",
               "type": "geometry",
@@ -4695,16 +4694,16 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0214,
+              "y": 0.2075,
               "uniqueID": "id-6511",
               "name": "Font_Size",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0214,
+              "y": 0.2853,
               "uniqueID": "id-6512",
               "name": "Decimals",
               "options": []
@@ -4773,10 +4772,10 @@
             "repoName": "Label_Bounding_Box",
             "isLocal": false
           },
+          "lastReloadedFromGithubAt": 1796424263860,
           "unitsKey": "Unitless",
           "fileTypeVersion": 1,
-          "scaleToProjectUnits": true,
-          "lastReloadedFromGithubAt": 1796424263860
+          "scaleToProjectUnits": true
         },
         {
           "atomType": "CutOrient",
@@ -4902,8 +4901,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0214,
+              "y": 0.1297,
               "uniqueID": "id-6520",
               "name": "Geometry",
               "type": "geometry",
@@ -4959,15 +4958,15 @@
             "repoName": "Center_XY",
             "isLocal": false
           },
+          "lastReloadedFromGithubAt": 1796424590353,
           "unitsKey": "MM",
           "fileTypeVersion": 1,
-          "scaleToProjectUnits": true,
-          "lastReloadedFromGithubAt": 1796424590353
+          "scaleToProjectUnits": true
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0214,
+          "y": 0.1297,
           "uniqueID": "id-6575",
           "name": "input",
           "type": "geometry",
@@ -4993,8 +4992,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 85,
-              "currentEquation": "85"
+              "ioValue": 85
             }
           ]
         },
