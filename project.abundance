@@ -4547,8 +4547,8 @@
         },
         {
           "atomType": "GitHubMolecule",
-          "x": 0.6931,
-          "y": 0.7875,
+          "x": 0.6964,
+          "y": 0.7705,
           "uniqueID": "id-6503",
           "name": "Label_Bounding_Box",
           "ioValues": [
@@ -4998,8 +4998,8 @@
         },
         {
           "atomType": "Gcode",
-          "x": 0.709,
-          "y": 0.255,
+          "x": 0.7136,
+          "y": 0.2408,
           "uniqueID": "id-6584",
           "ioValues": [
             {
@@ -5008,16 +5008,19 @@
             },
             {
               "name": "Tool Size",
-              "ioValue": 3.125,
-              "currentEquation": "3.125"
+              "ioValue": 3.125
             },
             {
               "name": "Passes",
-              "ioValue": 3
+              "ioValue": 6
             },
             {
               "name": "Speed",
               "ioValue": 1500
+            },
+            {
+              "name": "Spindle RPM",
+              "ioValue": 20000
             },
             {
               "name": "Cut Through",
@@ -5025,8 +5028,8 @@
             },
             {
               "name": "Part Name",
-              "ioValue": "Spice Rack",
-              "currentEquation": "Spice Rack"
+              "ioValue": "More Passes Spice Rack",
+              "currentEquation": "More Passes Spice Rack"
             }
           ],
           "partName": "New Molecule",
